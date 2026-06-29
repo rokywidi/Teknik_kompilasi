@@ -1,0 +1,80 @@
+// Conto 4: Program lengkap - Fibonacci, bilangan prima, lan statistik
+// Nuduhake kabeh fitur compiler
+
+// Fibonacci
+fungsi fibonacci(n) {
+  yen (n <= 0) { bali 0 }
+  yen (n == 1) { bali 1 }
+  isi a = 0
+  isi b = 1
+  isi i = 2
+  nalika (i <= n) {
+    isi c = a + b
+    a = b
+    b = c
+    i = i + 1
+  }
+  bali b
+}
+
+// Bilangan prima
+fungsi isPrima(n) {
+  yen (n < 2) { bali salah }
+  isi i = 2
+  nalika (i * i <= n) {
+    yen (n % i == 0) { bali salah }
+    i = i + 1
+  }
+  bali bener
+}
+
+// Statistik
+fungsi rerata(arr, n) {
+  isi total = 0
+  isi i = 0
+  nalika (i < n) {
+    total = total + arr[i]
+    i = i + 1
+  }
+  bali total / n
+}
+
+fungsi maksimum(arr, n) {
+  isi maks = arr[0]
+  isi i = 1
+  nalika (i < n) {
+    yen (arr[i] > maks) {
+      maks = arr[i]
+    }
+    i = i + 1
+  }
+  bali maks
+}
+
+// Program utama
+nulis("=== Barisan Fibonacci ===")
+isi i = 0
+nalika (i <= 10) {
+  nulis("F(" + i + ") = " + fibonacci(i))
+  i = i + 1
+}
+
+nulis("")
+nulis("=== Bilangan Prima 1-50 ===")
+isi bilangan = 2
+isi listPrima = ""
+nalika (bilangan <= 50) {
+  yen (isPrima(bilangan)) {
+    listPrima = listPrima + bilangan + " "
+  }
+  bilangan = bilangan + 1
+}
+nulis(listPrima)
+
+nulis("")
+nulis("=== Statistik ===")
+isi nilai = larik[85, 92, 78, 95, 88, 76, 90, 83, 87, 91]
+isi jml = 10
+nulis("Nilai: 85 92 78 95 88 76 90 83 87 91")
+nulis("Rerata: " + rerata(nilai, jml))
+nulis("Nilai tertinggi: " + maksimum(nilai, jml))

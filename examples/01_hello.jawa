@@ -1,0 +1,10 @@
+// Conto 1: Program pisanan - Hello World nganggo Basa Jawa
+// Compiler Basa Jawa -> JavaScript
+
+nulis("Sugeng rawuh, Donya!")
+nulis("Iki Compiler Basa Jawa!")
+
+isi jeneng = "Budi"
+isi umur = 20
+
+nulis("Aku jenenge " + jeneng + ", umur " + umur + " taun.")

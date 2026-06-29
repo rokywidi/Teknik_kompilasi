@@ -1,0 +1,16 @@
+// Conto 2: Faktorial lan rekursi
+// Nuduhake: fungsi, yen/yen_ora, bali
+
+fungsi factorial(n) {
+  yen (n <= 1) {
+    bali 1
+  }
+  bali n * factorial(n - 1)
+}
+
+// Uji coba
+isi i = 1
+nalika (i <= 10) {
+  nulis("factorial(" + i + ") = " + factorial(i))
+  i = i + 1
+}

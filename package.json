@@ -1,0 +1,14 @@
+{
+  "name": "jawa-compiler",
+  "version": "1.0.0",
+  "description": "Compiler Mini Basa Jawa -> JavaScript (Tugas UAS)",
+  "main": "src/index.js",
+  "scripts": {
+    "compile": "node src/index.js",
+    "test": "node tests/test.js",
+    "web": "npx http-server web -p 3000 -o",
+    "help": "node src/index.js --help"
+  },
+  "author": "Mahasiswa UAS",
+  "license": "MIT"
+}
